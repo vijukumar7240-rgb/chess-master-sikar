@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChessMaster Championship | Elite International Tournament</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Official website for the ChessMaster Championship 2026. Join the elite international tournament featuring top grandmasters, a prize pool of 25,000₹, and intense competition.">
+    <!-- Google Fonts: Cormorant Garamond (Heading) and Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <i class="fa-solid fa-chess-queen logo-icon"></i>
+                <span class="logo-text">CHESS<span class="highlight">MASTER</span></span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#schedule" class="nav-link">Schedule & Brackets</a>
+                <a href="#players" class="nav-link">Grandmasters</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="btn btn-primary nav-btn open-modal-btn" id="btn-register-nav">Register Now</button>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section class="hero" id="hero">
+            <canvas id="hero-particles"></canvas>
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-tagline animate-fade-in">
+                    <span class="tag-badge"><i class="fa-solid fa-crown"></i> Elite Chess Invitational</span>
+                </div>
+                <h1 class="hero-title animate-slide-up" id="hero-main-title">
+                    <span class="word">CHESSMASTER</span><br>
+                    <span class="word gradient-text shimmer-gold">CHAMPIONSHIP</span>
+                </h1>
+                <p class="hero-description animate-fade-in-delayed">
+                    Enter the arena of legends. Witness elite minds locking horns in a battle of supreme strategy and tactical warfare. 
+                </p>
+
+                <!-- Countdown Timer Placeholder -->
+                <div class="countdown-wrapper animate-fade-in-delayed" id="countdown-container">
+                    <h3 class="countdown-title">TOURNAMENT BEGINS IN</h3>
+                    <div class="countdown" id="countdown-timer">
+                        <div class="countdown-item">
+                            <span class="number" id="days">00</span>
+                            <span class="label">Days</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="number" id="hours">00</span>
+                            <span class="label">Hours</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="number" id="minutes">00</span>
+                            <span class="label">Mins</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="number" id="seconds">00</span>
+                            <span class="label">Secs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-actions animate-fade-in-delayed">
+                    <button class="btn btn-primary btn-lg open-modal-btn" id="btn-hero-register">
+                        <i class="fa-solid fa-chess-board"></i> Register Now
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 2. About the Tournament Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle"><i class="fa-solid fa-circle-info"></i> OVERVIEW</span>
+                    <h2 class="section-title">ABOUT THE TOURNAMENT</h2>
+                    <p class="section-description">A high-stakes international tournament designed to test the mental fortitude of elite chess tacticians.</p>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Column 1: Event Format -->
+                    <div class="about-col">
+                        <div class="about-card">
+                            <div class="about-card-icon"><i class="fa-solid fa-chess-knight"></i></div>
+                            <h3>Championship Format</h3>
+                            <p>The ChessMaster Championship follows a rigorous competitive structure designed to highlight consistent performance under time pressure:</p>
+                            <ul class="format-list">
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Qualifiers:</strong> Single-elimination online rounds to filter the top contenders.</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Matches:</strong> FIDE classical time control rules (90 mins + 30-second increment).</li>
+                                <li><i class="fa-solid fa-circle-check"></i> <strong>Tie-Breaks:</strong> 5-minute blitz playoffs followed by an Armageddon match if required.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Venue & Prize Pool -->
+                    <div class="about-col">
+                        <div class="about-card prize-venue-card">
+                            <div class="prize-highlight-box">
+                                <div class="prize-title">TOTAL PRIZE POOL</div>
+                                <div class="prize-amount">25,000₹</div>
+                                <div class="prize-tag">Including trophies and special category prizes</div>
+                            </div>
+                            <div class="venue-info-box">
+                                <h3><i class="fa-solid fa-location-dot"></i> Tournament Venue</h3>
+                                <p><strong>Royal Chess Hall</strong>, New Delhi, India. The offline stages will be played in an acoustically insulated, high-contrast, premium playing auditorium. Features live broadcast and GM commentary rooms.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Schedule & Brackets Section -->
+        <section class="schedule-brackets-section section-padding" id="schedule">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle"><i class="fa-solid fa-sitemap"></i> TIMELINE & PLAYOFFS</span>
+                    <h2 class="section-title">SCHEDULE & BRACKETS</h2>
+                    <p class="section-description">Follow the roadmap of the championship. Track dates, times, and pairing updates for each round.</p>
+                </div>
+
+                <div class="tab-control-wrapper">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="tab-schedule-list"><i class="fa-solid fa-calendar-days"></i> Tournament Schedule</button>
+                        <button class="tab-btn" data-tab="tab-brackets-tree"><i class="fa-solid fa-network-wired"></i> Playoff Brackets</button>
+                    </div>
+                </div>
+
+                <!-- Tab Content: Schedule Timeline -->
+                <div class="tab-content active" id="tab-schedule-list">
+                    <div class="timeline-container" id="timeline-list">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                </div>
+
+                <!-- Tab Content: Brackets Tree -->
+                <div class="tab-content" id="tab-brackets-tree">
+                    <div class="bracket-wrapper">
+                        <!-- Round 1: Qualifiers -->
+                        <div class="bracket-round">
+                            <h3 class="round-title">Qualifiers</h3>
+                            <div class="bracket-match">
+                                <div class="match-player winner">
+                                    <span class="seed">Q1</span>
+                                    <span class="name">Nishant Choudhary</span>
+                                    <span class="score">2.0</span>
+                                </div>
+                                <div class="match-player">
+                                    <span class="seed">Q8</span>
+                                    <span class="name">Mehil Saini</span>
+                                    <span class="score">0.0</span>
+                                </div>
+                            </div>
+                            <div class="bracket-match">
+                                <div class="match-player winner">
+                                    <span class="seed">Q4</span>
+                                    <span class="name">Ankit</span>
+                                    <span class="score">1.5</span>
+                                </div>
+                                <div class="match-player">
+                                    <span class="seed">Q5</span>
+                                    <span class="name">Hardik Choudhary</span>
+                                    <span class="score">0.5</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Divider -->
+                        <div class="bracket-divider"></div>
+
+                        <!-- Round 2: Quarter-Finals -->
+                        <div class="bracket-round">
+                            <h3 class="round-title">Quarter-Finals</h3>
+                            <div class="bracket-match">
+                                <div class="match-player winner">
+                                    <span class="seed">Q1</span>
+                                    <span class="name">Nishant Choudhary</span>
+                                    <span class="score">1.5</span>
+                                </div>
+                                <div class="match-player">
+                                    <span class="seed">Q4</span>
+                                    <span class="name">Ankit</span>
+                                    <span class="score">0.5</span>
+                                </div>
+                            </div>
+                            <div class="bracket-match">
+                                <div class="match-player">
+                                    <span class="seed">Q3</span>
+                                    <span class="name">Tanishq Soni</span>
+                                    <span class="score">1.0</span>
+                                </div>
+                                <div class="match-player winner">
+                                    <span class="seed">Q2</span>
+                                    <span class="name">Mohit Jakhar</span>
+                                    <span class="score">2.0</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Divider -->
+                        <div class="bracket-divider"></div>
+
+                        <!-- Round 3: Semi-Finals -->
+                        <div class="bracket-round">
+                            <h3 class="round-title">Semi-Finals</h3>
+                            <div class="bracket-match">
+                                <div class="match-player winner">
+                                    <span class="seed">Q1</span>
+                                    <span class="name">Nishant Choudhary</span>
+                                    <span class="score">1.5</span>
+                                </div>
+                                <div class="match-player">
+                                    <span class="seed">Q2</span>
+                                    <span class="name">Mohit Jakhar</span>
+                                    <span class="score">0.5</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Divider -->
+                        <div class="bracket-divider"></div>
+
+                        <!-- Round 4: Grand Finale -->
+                        <div class="bracket-round">
+                            <h3 class="round-title">Grand Finale</h3>
+                            <div class="bracket-match championship-match">
+                                <div class="match-player">
+                                    <span class="seed">W1</span>
+                                    <span class="name">Nishant Choudhary</span>
+                                    <span class="score">-</span>
+                                </div>
+                                <div class="match-player">
+                                    <span class="seed">W2</span>
+                                    <span class="name">TBD Challenger</span>
+                                    <span class="score">-</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Featured Grandmasters Section -->
+        <section class="players-section section-padding" id="players">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle"><i class="fa-solid fa-users"></i> ELITE PARTICIPANTS</span>
+                    <h2 class="section-title">FEATURED GRANDMASTERS</h2>
+                    <p class="section-description">A stellar lineup of top competing chess minds vying for the ChessMaster Championship title.</p>
+                </div>
+
+                <div class="players-grid" id="players-grid">
+                    <!-- Populated dynamically by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 5. Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-chess-queen logo-icon"></i>
+                    <span class="logo-text">CHESS<span class="highlight">MASTER</span></span>
+                </a>
+                <p class="footer-desc">The official home of the ChessMaster Championship 2026. Raising the standard of international competitive chess tournaments.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
+                    <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Tournament</a></li>
+                    <li><a href="#schedule">Schedule & Brackets</a></li>
+                    <li><a href="#players">Featured Grandmasters</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-sponsors">
+                <h4>Official Sponsors</h4>
+                <div class="sponsor-logo-grid">
+                    <div class="sponsor-logo-item" title="Floreto World School"><i class="fa-solid fa-school logo-icon"></i> Floreto World School</div>
+                    <div class="sponsor-logo-item" title="Navjeevan CBSE Academy"><i class="fa-solid fa-graduation-cap logo-icon"></i> Navjeevan CBSE Academy</div>
+                    <div class="sponsor-logo-item" title="Prince High School"><i class="fa-solid fa-building-columns logo-icon"></i> Prince High School</div>
+                </div>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Tournament Updates</h4>
+                <p>Subscribe to receive bracket alerts, round reports, and spectator links.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Email Address" required id="newsletter-email">
+                    <button type="submit" class="btn btn-primary" id="newsletter-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 ChessMaster Championship. All Rights Reserved. FIDE Approved Event. Designed for Chess Enthusiasts.</p>
+        </div>
+    </footer>
+
+    <!-- Registration Modal -->
+    <div class="modal-overlay" id="registration-modal">
+        <div class="modal-card">
+            <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Registration Modal">&times;</button>
+            <div class="modal-header">
+                <i class="fa-solid fa-trophy modal-icon"></i>
+                <h3>Register Now</h3>
+                <p>Submit your details to enter the ChessMaster Championship 2026 online qualifiers.</p>
+            </div>
+            <form class="modal-form" id="registration-form">
+                <div class="form-group">
+                    <label for="reg-name">Full Name</label>
+                    <input type="text" id="reg-name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email Address</label>
+                    <input type="email" id="reg-email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reg-type">Category</label>
+                        <select id="reg-type" required>
+                            <option value="qualifier">Qualifier Player (FIDE 1800+)</option>
+                            <option value="school-under-18">School Player (Under 18)</option>
+                            <option value="spectator">VIP Spectator Pass</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-school">School / Club Name</label>
+                        <input type="text" id="reg-school" placeholder="e.g. Royal Academy" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reg-username">Chess.com / Lichess ID</label>
+                        <input type="text" id="reg-username" placeholder="e.g. ChessMaster01" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-fide">FIDE Rating</label>
+                        <input type="number" id="reg-fide" placeholder="e.g. 1950" min="0" max="3000">
+                    </div>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="reg-terms" required>
+                    <label for="reg-terms">I agree to FIDE Anti-Cheating Regulations.</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="btn-submit-registration">Submit Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Toast Alert -->
+    <div class="success-toast" id="success-toast">
+        <i class="fa-solid fa-circle-check toast-icon"></i>
+        <div class="toast-content">
+            <h4>Registration Submitted!</h4>
+            <p>We've sent the details to your email.</p>
+        </div>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
